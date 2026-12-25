@@ -1,0 +1,6 @@
+# Used by Streamlit Community Cloud (web UI) and for running locally.
+# The extra index gives the small CPU-only PyTorch build (no GPU needed for prediction).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+streamlit
+nltk

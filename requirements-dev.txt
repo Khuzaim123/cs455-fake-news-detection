@@ -1,0 +1,5 @@
+# For running the tests:  pip install -r requirements.txt -r requirements-dev.txt
+fastapi
+uvicorn
+httpx
+pytest

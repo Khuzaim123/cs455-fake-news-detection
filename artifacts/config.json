@@ -1,0 +1,80 @@
+{
+  "max_len": 500,
+  "max_vocab": 30000,
+  "preprocessing": {
+    "remove_stopwords": true,
+    "lemmatize": true
+  },
+  "best_model": "bilstm",
+  "labels": {
+    "0": "Real",
+    "1": "Fake"
+  },
+  "quick_mode": false,
+  "models": {
+    "cnn": {
+      "hparams": {
+        "embed_dim": 128,
+        "num_filters": 100,
+        "filter_sizes": [
+          3,
+          4,
+          5
+        ],
+        "dropout": 0.5
+      },
+      "train": {
+        "lr": 0.001,
+        "batch_size": 32
+      },
+      "test_metrics": {
+        "accuracy": 0.9850246652572234,
+        "precision": 0.9888712241653418,
+        "recall": 0.9776031434184675,
+        "f1": 0.9832049002173483,
+        "roc_auc": 0.9986240641936048
+      },
+      "best_epoch": 4
+    },
+    "lstm": {
+      "hparams": {
+        "embed_dim": 128,
+        "hidden_dim": 128,
+        "num_layers": 1,
+        "dropout": 0.5
+      },
+      "train": {
+        "lr": 0.002,
+        "batch_size": 64
+      },
+      "test_metrics": {
+        "accuracy": 0.9843199436222692,
+        "precision": 0.9861441013460016,
+        "recall": 0.9787819253438114,
+        "f1": 0.9824492210609347,
+        "roc_auc": 0.9983406947070269
+      },
+      "best_epoch": 7
+    },
+    "bilstm": {
+      "hparams": {
+        "embed_dim": 128,
+        "hidden_dim": 128,
+        "num_layers": 1,
+        "dropout": 0.5
+      },
+      "train": {
+        "lr": 0.002,
+        "batch_size": 64
+      },
+      "test_metrics": {
+        "accuracy": 0.9883720930232558,
+        "precision": 0.9901146698299723,
+        "recall": 0.9838899803536346,
+        "f1": 0.9869925108395743,
+        "roc_auc": 0.9992941489471844
+      },
+      "best_epoch": 8
+    }
+  }
+}

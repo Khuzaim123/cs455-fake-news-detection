@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!requirements-api.txt
+!fakenews_core.py
+!api.py
+!artifacts

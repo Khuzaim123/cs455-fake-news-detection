@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+# course documents stay private
+*.docx
+*.pdf
+*.zip
